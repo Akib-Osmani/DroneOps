@@ -4,71 +4,81 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Pilot Compliance - DroneOps</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+    <link rel="stylesheet" href="../../public/css/style.css">
 </head>
 <body>
-    <header>
-        <p><a href="../../index.html"><strong>DroneOps</strong></a> - Aerial Survey &amp; Fleet Management</p>
+    <header class="navbar">
+        <a href="../../index.html" class="brand">DroneOps</a>
         <nav>
-            <a href="../../index.html">Home</a> |
-            <a href="../auth/login.html">Login</a> |
-            <a href="../auth/register.html">Register</a> |
-            <a href="../auth/profile.html">Pilot Dashboard</a> |
-            <a href="../pilot/flight_request.html">New Flight Plan</a> |
-            <a href="../pilot/my_flights.html">My Flights</a> |
-            <a href="../tech/drones.html">Drone Grid</a> |
-            <a href="../tech/maintenance.html">Maintenance</a> |
-            <a href="../admin/flights.html">Flight Schedule</a> |
-            <a href="../admin/fleet.html">Fleet</a> |
-            <a href="../admin/users.html">Users</a> |
-            <a href="../safety/dashboard.html">Safety</a>
+            <a href="../../index.html">Home</a>
+            <a href="../auth/login.html">Login</a>
+            <a href="../auth/register.html">Register</a>
+            <a href="../auth/profile.html">Pilot Dashboard</a>
+            <a href="../pilot/flight_request.html">New Flight Plan</a>
+            <a href="../pilot/my_flights.html">My Flights</a>
+            <a href="../tech/drones.html">Drone Grid</a>
+            <a href="../tech/maintenance.html">Maintenance</a>
+            <a href="../admin/flights.html">Flight Schedule</a>
+            <a href="../admin/fleet.html">Fleet</a>
+            <a href="../admin/users.html">Users</a>
+            <a href="dashboard.html">Safety</a>
         </nav>
     </header>
 
-    <main>
-        <h1>Pilot Compliance</h1>
-        <p>Every pilot's license, expiry date and flight hours. Send a notice when a license needs attention.</p>
-        <p><a href="dashboard.html">Back to dashboard</a> | <a href="notices.html">Issue Notice</a></p>
+    <main class="container">
+        <div class="page-head">
+            <h1>Pilot Compliance</h1>
+            <div class="quick-action-bar">
+                <a href="dashboard.html" class="btn btn-small btn-ghost">Back to dashboard</a>
+                <a href="notices.html" class="btn btn-small btn-ok">Issue Notice</a>
+            </div>
+        </div>
+        <p class="muted">Every pilot's license, expiry date and flight hours. Send a notice when a license needs attention.</p>
 
-        <table>
-            <caption>Pilot roster</caption>
-            <thead>
-                <tr>
-                    <th>ID</th>
-                    <th>Pilot</th>
-                    <th>University email</th>
-                    <th>License</th>
-                    <th>Expires</th>
-                    <th>Flight hours</th>
-                    <th>Status</th>
-                    <th>Notice</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>#3</td>
-                    <td>Demo Pilot</td>
-                    <td>pilot@student.aiub.edu</td>
-                    <td>DRN-100001</td>
-                    <td>2028-12-31</td>
-                    <td>1.5</td>
-                    <td>Compliant</td>
-                    <td><a href="notices.html?recipient_id=3">Issue notice</a></td>
-                </tr>
-                <tr>
-                    <td>#4</td>
-                    <td>Tanvir Ahmed</td>
-                    <td>23-11111-1@student.aiub.edu</td>
-                    <td>DRN-200002</td>
-                    <td>2027-06-30</td>
-                    <td>0</td>
-                    <td>Compliant</td>
-                    <td><a href="notices.html?recipient_id=4">Issue notice</a></td>
-                </tr>
-            </tbody>
-        </table>
+        <section class="card">
+            <table>
+                <caption>Pilot roster</caption>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Pilot</th>
+                        <th>University email</th>
+                        <th>License</th>
+                        <th>Expires</th>
+                        <th>Flight hours</th>
+                        <th>Status</th>
+                        <th>Notice</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="mono">#3</td>
+                        <td>Demo Pilot</td>
+                        <td class="mono">pilot@student.aiub.edu</td>
+                        <td class="mono">DRN-100001</td>
+                        <td class="mono">2028-12-31</td>
+                        <td class="mono">1.5</td>
+                        <td><span class="badge badge-approved">Compliant</span></td>
+                        <td><a href="notices.html?recipient_id=3" class="btn btn-small btn-ghost">Issue notice</a></td>
+                    </tr>
+                    <tr>
+                        <td class="mono">#4</td>
+                        <td>Tanvir Ahmed</td>
+                        <td class="mono">23-11111-1@student.aiub.edu</td>
+                        <td class="mono">DRN-200002</td>
+                        <td class="mono">2027-06-30</td>
+                        <td class="mono">0</td>
+                        <td><span class="badge badge-approved">Compliant</span></td>
+                        <td><a href="notices.html?recipient_id=4" class="btn btn-small btn-ghost">Issue notice</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
     </main>
 
-    <footer>
+    <footer class="footer">
         <p>DroneOps - Web Technologies (Lab) group project</p>
     </footer>
 </body>
