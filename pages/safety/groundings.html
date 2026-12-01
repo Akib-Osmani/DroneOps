@@ -4,32 +4,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Grounding &amp; Damage Audit - DroneOps</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+    <link rel="stylesheet" href="../../public/css/style.css">
 </head>
 <body>
-    <header>
-        <p><a href="../../index.html"><strong>DroneOps</strong></a> - Aerial Survey &amp; Fleet Management</p>
+    <header class="navbar">
+        <a href="../../index.html" class="brand">DroneOps</a>
         <nav>
-            <a href="../../index.html">Home</a> |
-            <a href="../auth/login.html">Login</a> |
-            <a href="../auth/register.html">Register</a> |
-            <a href="../auth/profile.html">Pilot Dashboard</a> |
-            <a href="../pilot/flight_request.html">New Flight Plan</a> |
-            <a href="../pilot/my_flights.html">My Flights</a> |
-            <a href="../tech/drones.html">Drone Grid</a> |
-            <a href="../tech/maintenance.html">Maintenance</a> |
-            <a href="../admin/flights.html">Flight Schedule</a> |
-            <a href="../admin/fleet.html">Fleet</a> |
-            <a href="../admin/users.html">Users</a> |
-            <a href="../safety/dashboard.html">Safety</a>
+            <a href="../../index.html">Home</a>
+            <a href="../auth/login.html">Login</a>
+            <a href="../auth/register.html">Register</a>
+            <a href="../auth/profile.html">Pilot Dashboard</a>
+            <a href="../pilot/flight_request.html">New Flight Plan</a>
+            <a href="../pilot/my_flights.html">My Flights</a>
+            <a href="../tech/drones.html">Drone Grid</a>
+            <a href="../tech/maintenance.html">Maintenance</a>
+            <a href="../admin/flights.html">Flight Schedule</a>
+            <a href="../admin/fleet.html">Fleet</a>
+            <a href="../admin/users.html">Users</a>
+            <a href="dashboard.html">Safety</a>
         </nav>
     </header>
 
-    <main>
-        <h1>Grounding &amp; Damage Audit</h1>
-        <p>Review the drones that technicians grounded or reported as damaged, and record the safety decision.</p>
-        <p><a href="dashboard.html">Back to dashboard</a></p>
+    <main class="container">
+        <div class="page-head">
+            <h1>Grounding &amp; Damage Audit</h1>
+            <div class="quick-action-bar">
+                <a href="dashboard.html" class="btn btn-small btn-ghost">Back to dashboard</a>
+            </div>
+        </div>
+        <p class="muted">Review the drones that technicians grounded or reported as damaged, and record the safety decision.</p>
 
-        <form action="#" method="get">
+        <form action="#" method="get" class="filter-form">
             <label for="drone_filter">Drone</label>
             <select id="drone_filter" name="drone_id">
                 <option value="">All drones</option>
@@ -43,10 +50,10 @@
                 <option>Under Investigation</option>
                 <option>Resolved / Cleared</option>
             </select>
-            <button type="submit">Filter</button>
+            <button type="submit" class="btn btn-small btn-ghost">Filter</button>
         </form>
 
-        <section>
+        <section class="card">
             <table>
                 <thead>
                     <tr>
@@ -60,13 +67,21 @@
                 </thead>
                 <tbody>
                     <tr id="incident-3">
-                        <td>#3</td>
-                        <td>AUT-EVO-003<br>Autel EVO II Pro<br>Grounded</td>
-                        <td>Demo Technician<br>2026-10-12 14:20<br>Cracked arm found after landing, sent for repair</td>
-                        <td>Damage reported</td>
-                        <td>Under Investigation</td>
+                        <td class="mono">#3</td>
                         <td>
-                            <form action="#" method="post">
+                            <span class="mono">AUT-EVO-003</span><br>
+                            <span class="muted">Autel EVO II Pro</span><br>
+                            <span class="badge badge-grounded">Grounded</span>
+                        </td>
+                        <td>
+                            Demo Technician<br>
+                            <span class="muted mono">2026-10-12 14:20</span><br>
+                            Cracked arm found after landing, sent for repair
+                        </td>
+                        <td><span class="badge badge-danger">Damage reported</span></td>
+                        <td><span class="badge badge-warn">Under Investigation</span></td>
+                        <td>
+                            <form action="#" method="post" class="decision-form">
                                 <input type="hidden" name="incident_id" value="3">
                                 <label for="safety_status-3">New status</label>
                                 <select id="safety_status-3" name="safety_status">
@@ -75,7 +90,9 @@
                                 </select>
                                 <label for="safety_notes-3">Resolution notes</label>
                                 <input type="text" id="safety_notes-3" name="safety_notes" maxlength="500" placeholder="Needed when you clear the drone">
-                                <button type="submit">Save status</button>
+                                <div class="decision-buttons">
+                                    <button type="submit" class="btn btn-small btn-ok">Save status</button>
+                                </div>
                             </form>
                         </td>
                     </tr>
@@ -84,7 +101,7 @@
         </section>
     </main>
 
-    <footer>
+    <footer class="footer">
         <p>DroneOps - Web Technologies (Lab) group project</p>
     </footer>
 </body>
