@@ -262,3 +262,10 @@ legend {
 /* 
    SECTION 5 - Rafisa: safety pages
 */
+/* Extra status colours used on the safety pages */
+.badge-warn { color: var(--warn); }
+.badge-danger { color: var(--danger); }
+.badge-sent { color: var(--accent); }
+
+/* Row of shortcut buttons next to a page title */
+.quick-action-bar { display: flex; flex-wrap: wrap; gap: .75rem; }
