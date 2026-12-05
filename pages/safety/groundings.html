@@ -7,6 +7,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
     <link rel="stylesheet" href="../../public/css/style.css">
+    <script src="../../public/js/validate.js" defer></script>
+    <script src="../../public/js/safety.js" defer></script>
 </head>
 <body>
     <header class="navbar">
@@ -81,7 +83,7 @@
                         <td><span class="badge badge-danger">Damage reported</span></td>
                         <td><span class="badge badge-warn">Under Investigation</span></td>
                         <td>
-                            <form action="#" method="post" class="decision-form">
+                            <form action="#" method="post" class="decision-form incident-form">
                                 <input type="hidden" name="incident_id" value="3">
                                 <label for="safety_status-3">New status</label>
                                 <select id="safety_status-3" name="safety_status">
