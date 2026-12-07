@@ -253,7 +253,30 @@ legend {
 
 /* 
    SECTION 3 - Nashid: drone grid, dashboard numbers, status labels
- */
+*/
+
+/* Drone grid (CSS Grid) */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 2rem 2.5rem; }
+.drone-card { padding-bottom: 1.25rem; border-bottom: 1px solid var(--line); }
+.drone-card h2 { font-size: 1rem; color: var(--muted); margin: 0 0 .5rem; }
+.drone-card form { margin-top: .75rem; }
+
+/* Lists without bullets */
+.plain { list-style: none; padding: 0; margin: 0; }
+
+/* Dashboard numbers */
+.stats { display: flex; flex-wrap: wrap; gap: 1rem 4rem; margin: 0; }
+.stat dt { color: var(--muted); font-size: .9rem; }
+.stat dd { margin: 0; font-size: 2rem; font-weight: 600; line-height: 1.35; }
+
+/* Status labels: the colour of the text shows the status */
+.badge { font-weight: 600; font-size: .9rem; color: var(--muted); }
+.badge-active, .badge-approved { color: var(--ok); }
+.badge-grounded, .badge-denied { color: var(--danger); }
+.badge-pending { color: var(--warn); }
+
+
+
 
 /* 
    SECTION 4 - Amana: buttons, tables, dispatcher controls
@@ -269,3 +292,5 @@ legend {
 
 /* Row of shortcut buttons next to a page title */
 .quick-action-bar { display: flex; flex-wrap: wrap; gap: .75rem; }
+
+
