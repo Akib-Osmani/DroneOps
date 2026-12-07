@@ -7,6 +7,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
     <link rel="stylesheet" href="../../public/css/style.css">
+    <script src="../../public/js/validate.js" defer></script>
+    <script src="../../public/js/auth.js" defer></script>
+    <script src="../../public/js/admin.js" defer></script>
 </head>
 <body>
     <header class="navbar">
@@ -32,7 +35,7 @@
 
         <section class="card">
             <h2>Create account</h2>
-            <form action="#" method="post">
+            <form action="#" method="post" id="user-form">
                 <div class="row">
                     <p>
                         <label for="name">Full name</label>
@@ -68,7 +71,7 @@
                     </div>
                 </fieldset>
 
-                <fieldset>
+                <fieldset id="license-fields">
                     <legend>Pilot license (pilots only)</legend>
                     <div class="row">
                         <p>
@@ -120,7 +123,7 @@
                         <td class="mono">-</td>
                         <td class="mono">-</td>
                         <td>
-                            <form action="#" method="post">
+                            <form action="#" method="post" data-confirm="Delete Demo Technician?">
                                 <input type="hidden" name="user_id" value="2">
                                 <button type="submit" class="btn btn-small btn-danger">Delete</button>
                             </form>
@@ -133,7 +136,7 @@
                         <td class="mono">DRN-100001</td>
                         <td class="mono">2028-12-31</td>
                         <td>
-                            <form action="#" method="post">
+                            <form action="#" method="post" data-confirm="Delete Demo Pilot and all their flights?">
                                 <input type="hidden" name="user_id" value="3">
                                 <button type="submit" class="btn btn-small btn-danger">Delete</button>
                             </form>
@@ -146,7 +149,7 @@
                         <td class="mono">DRN-200002</td>
                         <td class="mono">2027-06-30</td>
                         <td>
-                            <form action="#" method="post">
+                            <form action="#" method="post" data-confirm="Delete Tanvir Ahmed and all their flights?">
                                 <input type="hidden" name="user_id" value="4">
                                 <button type="submit" class="btn btn-small btn-danger">Delete</button>
                             </form>
