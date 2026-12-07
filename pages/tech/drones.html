@@ -4,72 +4,79 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Drone Grid - DroneOps</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+    <link rel="stylesheet" href="../../public/css/style.css">
 </head>
 <body>
-    <header>
-        <p><a href="../../index.html"><strong>DroneOps</strong></a> - Aerial Survey &amp; Fleet Management</p>
+    <header class="navbar">
+        <a href="../../index.html" class="brand">DroneOps</a>
         <nav>
-            <a href="../../index.html">Home</a> |
-            <a href="../auth/login.html">Login</a> |
-            <a href="../auth/register.html">Register</a> |
-            <a href="../auth/profile.html">Pilot Dashboard</a> |
-            <a href="../pilot/flight_request.html">New Flight Plan</a> |
-            <a href="../pilot/my_flights.html">My Flights</a> |
-            <a href="../tech/drones.html">Drone Grid</a> |
-            <a href="../tech/maintenance.html">Maintenance</a> |
-            <a href="../admin/flights.html">Flight Schedule</a> |
-            <a href="../admin/fleet.html">Fleet</a> |
-            <a href="../admin/users.html">Users</a> |
+            <a href="../../index.html">Home</a>
+            <a href="../auth/login.html">Login</a>
+            <a href="../auth/register.html">Register</a>
+            <a href="../auth/profile.html">Pilot Dashboard</a>
+            <a href="../pilot/flight_request.html">New Flight Plan</a>
+            <a href="../pilot/my_flights.html">My Flights</a>
+            <a href="drones.html">Drone Grid</a>
+            <a href="maintenance.html">Maintenance</a>
+            <a href="../admin/flights.html">Flight Schedule</a>
+            <a href="../admin/fleet.html">Fleet</a>
+            <a href="../admin/users.html">Users</a>
             <a href="../safety/dashboard.html">Safety</a>
         </nav>
     </header>
 
-    <main>
-        <h1>Drone Grid</h1>
-        <p>Every drone in the fleet. Ground a drone to stop it from flying, or clear it when it is ready again.</p>
-        <p><a href="maintenance.html">Log maintenance work</a></p>
+    <main class="container">
+        <div class="page-head">
+            <h1>Drone Grid</h1>
+            <a href="maintenance.html" class="btn">Log maintenance work</a>
+        </div>
+        <p class="muted">Every drone in the fleet. Ground a drone to stop it from flying, or clear it when it is ready again.</p>
 
-        <article>
-            <h2>DJI-M300-001</h2>
-            <ul>
-                <li>Model: DJI Matrice 300 RTK</li>
-                <li>Status: Active</li>
-                <li>Battery cycles: 42</li>
-            </ul>
-            <form action="#" method="post">
-                <input type="hidden" name="drone_id" value="1">
-                <button type="submit" name="status" value="Grounded">Ground drone</button>
-            </form>
-        </article>
+        <div class="grid">
+            <article class="drone-card">
+                <h2 class="mono">DJI-M300-001</h2>
+                <ul class="plain">
+                    <li>Model: DJI Matrice 300 RTK</li>
+                    <li>Status: <span class="badge badge-active">Active</span></li>
+                    <li>Battery cycles: <span class="mono">42</span></li>
+                </ul>
+                <form action="#" method="post">
+                    <input type="hidden" name="drone_id" value="1">
+                    <button type="submit" name="status" value="Grounded" class="btn btn-small btn-danger">Ground drone</button>
+                </form>
+            </article>
 
-        <article>
-            <h2>DJI-M3E-002</h2>
-            <ul>
-                <li>Model: DJI Mavic 3 Enterprise</li>
-                <li>Status: Active</li>
-                <li>Battery cycles: 118</li>
-            </ul>
-            <form action="#" method="post">
-                <input type="hidden" name="drone_id" value="2">
-                <button type="submit" name="status" value="Grounded">Ground drone</button>
-            </form>
-        </article>
+            <article class="drone-card">
+                <h2 class="mono">DJI-M3E-002</h2>
+                <ul class="plain">
+                    <li>Model: DJI Mavic 3 Enterprise</li>
+                    <li>Status: <span class="badge badge-active">Active</span></li>
+                    <li>Battery cycles: <span class="mono">118</span></li>
+                </ul>
+                <form action="#" method="post">
+                    <input type="hidden" name="drone_id" value="2">
+                    <button type="submit" name="status" value="Grounded" class="btn btn-small btn-danger">Ground drone</button>
+                </form>
+            </article>
 
-        <article>
-            <h2>AUT-EVO-003</h2>
-            <ul>
-                <li>Model: Autel EVO II Pro</li>
-                <li>Status: Grounded</li>
-                <li>Battery cycles: 305</li>
-            </ul>
-            <form action="#" method="post">
-                <input type="hidden" name="drone_id" value="3">
-                <button type="submit" name="status" value="Active">Clear for flight</button>
-            </form>
-        </article>
+            <article class="drone-card">
+                <h2 class="mono">AUT-EVO-003</h2>
+                <ul class="plain">
+                    <li>Model: Autel EVO II Pro</li>
+                    <li>Status: <span class="badge badge-grounded">Grounded</span></li>
+                    <li>Battery cycles: <span class="mono">305</span></li>
+                </ul>
+                <form action="#" method="post">
+                    <input type="hidden" name="drone_id" value="3">
+                    <button type="submit" name="status" value="Active" class="btn btn-small btn-ok">Clear for flight</button>
+                </form>
+            </article>
+        </div>
     </main>
 
-    <footer>
+    <footer class="footer">
         <p>DroneOps - Web Technologies (Lab) group project</p>
     </footer>
 </body>
