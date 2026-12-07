@@ -1,7 +1,7 @@
 # DroneOps: Aerial Survey and Fleet Management System
 
 Group project for Web Technologies (Lab).
-
+Live Link: https://droneopss.netlify.app/
 DroneOps keeps an organisation's drone work in one place. Pilots request flights, technicians record the condition of every drone, a dispatcher approves or denies each flight request, and a safety officer watches damage reports and pilot licenses.
 
 ## Group
