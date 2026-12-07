@@ -7,6 +7,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
     <link rel="stylesheet" href="../../public/css/style.css">
+    <script src="../../public/js/validate.js" defer></script>
+    <script src="../../public/js/auth.js" defer></script>
 </head>
 <body>
     <header class="navbar">
@@ -31,7 +33,7 @@
         <h1>Crew Login</h1>
         <p class="muted">Pilots, technicians and dispatchers log in here.</p>
 
-        <form action="#" method="post">
+        <form action="#" method="post" id="login-form">
             <p>
                 <label for="email">Email</label>
                 <input type="email" id="email" name="email" required autocomplete="email">
