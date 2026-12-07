@@ -7,6 +7,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
     <link rel="stylesheet" href="../../public/css/style.css">
+    <script src="../../public/js/validate.js" defer></script>
+    <script src="../../public/js/flight.js" defer></script>
 </head>
 <body>
     <header class="navbar">
@@ -31,7 +33,7 @@
         <h1>New Flight Plan</h1>
         <p class="muted">Fill in the details of your flight. The dispatcher will approve or deny the request.</p>
 
-        <form action="#" method="post">
+        <form action="#" method="post" id="flight-form">
             <p>
                 <label for="drone_id">Drone</label>
                 <select id="drone_id" name="drone_id" required>
